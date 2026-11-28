@@ -71,6 +71,11 @@ See [ROADMAP.md](ROADMAP.md) for planned repository improvements. Priorities may
 
 ## License
 
-**No repository-wide license has been selected yet.** Until a license is added, others should not assume they have permission to reuse, modify, or distribute repository contents. Individual projects and assets may have separate terms.
+## Licensing
 
-If this repository is intended to be an open-source project, choose an appropriate OSI-approved license and add its full license text before describing the repository as openly licensed. The license should reflect the actual permissions the maintainer wants to grant.
+This repository uses separate licensing terms for source code and creative media.
+
+- **Source code:** Original code is licensed under the [MIT License](LICENSE).
+- **Animations and artwork:** Original animations, videos, illustrations, character artwork, and other creative media are protected under [Media Rights](MEDIA-RIGHTS.md). All rights are reserved unless permission is granted.
+- **Licensing details:** Read the [Licensing Guide](LICENSING-GUIDE.md) for the full explanation.
+Third-party assets, libraries, fonts, music, and other materials remain subject to their respective licenses and ownership terms.
